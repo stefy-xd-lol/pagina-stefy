@@ -131,12 +131,10 @@ const flechas = document.querySelectorAll(".controles div:last-child button");
 flechas[0].onclick = () => cambiarFoto(indice - 1);
 flechas[1].onclick = () => cambiarFoto(indice + 1);
 
-// Simulación local sin almacenamiento ni envío de datos.
+// WhatsApp usa el número internacional sin espacios ni signo más.
 const formulario = buscar("form");
-const estado = buscar("[role=status]");
 const telefono = buscar("[type=tel]");
 formulario.oninput = () => {
-  estado.textContent = "";
   telefono.setCustomValidity(
     telefono.value.replace(/\D/g, "").length < 7
       ? "Ingresá al menos siete dígitos."
@@ -146,14 +144,24 @@ formulario.oninput = () => {
     consulta.value.trim() ? "" : "Escribí una consulta.",
   );
 };
-formulario.onsubmit = (e) => {
-  e.preventDefault();
-  estado.textContent =
-    "¡Gracias! Simulación completada. Tu consulta no se envió.";
-  formulario.reset();
+function abrirWhatsApp(mensaje) {
+  const destino = "5493543200347";
+  const enlace = "https://wa.me/" + destino + "?text=" + encodeURIComponent(mensaje);
+  window.open(enlace, "_blank", "noopener,noreferrer");
+}
+
+formulario.onsubmit = (evento) => {
+  evento.preventDefault();
+  const mensaje = [
+    "¡Hola, SolarStef!",
+    "Nombre: " + formulario.querySelector("input").value.trim(),
+    "Correo: " + buscar("[type=email]").value.trim(),
+    "Teléfono: " + telefono.value.trim(),
+    "Consulta: " + consulta.value.trim(),
+  ].join("\n");
+  abrirWhatsApp(mensaje);
 };
+
 buscar("#wsp").onclick = () => {
-  estado.textContent =
-    "WhatsApp · Hola, soy Stefy de SolarStef. ¿Qué producto te interesa? (Chat simulado)";
-  estado.scrollIntoView({ block: "center" });
+  abrirWhatsApp(consulta.value.trim() || "¡Hola, SolarStef! Quisiera hacer una consulta.");
 };
