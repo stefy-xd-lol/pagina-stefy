@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SolarStef.com | Soluciones en energía solar</title>
+    <link rel="icon" href="recursos/sol.svg" />
+    <link rel="stylesheet" href="estilos/site.css" />
+    <script defer src="scripts/site.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap fila">
+        <a class="marca" href="#inicio"
+          ><img src="recursos/sol.svg" alt="" />SolarStef</a
+        >
+        <nav id="menu">
+          <a href="#inicio">Inicio</a><a href="#productos">Productos</a
+          ><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a
+          ><a href="#beneficios">Beneficios</a>
+        </nav>
+        <a href="#contacto" class="btn"
+          ><svg viewBox="0 0 24 24">
+            <path d="M21 11.5A9 9 0 0 1 8 20l-5 1 1-5a9 9 0 1 1 17-4.5Z" /></svg
+          >Contacto</a
+        >
+        <button
+          id="abrir"
+          aria-label="Menú"
+          aria-controls="menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+    <main>
+      <section id="inicio">
+        <div class="wrap">
+          <div class="etiqueta">SolarStef · Energía renovable</div>
+          <h1>Energía solar para<br /><span>un futuro limpio.</span></h1>
+          <p>
+            En SolarStef te ayudamos a aprovechar el sol con tecnología
+            eficiente para tu hogar o negocio.
+          </p>
+          <a class="btn" href="#productos"
+            >Ver productos
+            <svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" /></svg
+          ></a>
+          <div class="fila controles">
+            <div id="puntos"></div>
+            <div>
+              <button aria-label="Imagen anterior">‹</button
+              ><button aria-label="Imagen siguiente">›</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="productos" class="wrap bloque">
+        <div class="etiqueta">Catálogo</div>
+        <div class="fila titulo">
+          <h2>Nuestros productos</h2>
+          <label class="filtro"
+            ><svg viewBox="0 0 24 24">
+              <path d="M3 7h4m4 0h10M3 17h10m4 0h4" />
+              <circle cx="9" cy="7" r="2" />
+              <circle cx="15" cy="17" r="2" />
+            </svg>
+            <select aria-label="Filtrar productos">
+              <option>Todas las categorías</option>
+              <option>Agua caliente</option>
+              <option>Electricidad</option>
+              <option>Iluminación</option>
+              <option>Bombeo</option>
+            </select></label
+          >
+        </div>
+        <div id="lista" class="grilla"></div>
+      </section>
+      <section id="servicios" class="oscuro bloque">
+        <div class="wrap">
+          <div class="etiqueta">Servicios</div>
+          <h2>De la idea a la instalación</h2>
+          <div class="grilla">
+            <article>
+              <span>01</span>
+              <h3>Asesoramiento</h3>
+              Analizamos tu consumo y las horas de sol que recibe tu techo para
+              elegir el equipo adecuado.
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Instalación</h3>
+              Planificamos la ubicación de los equipos, realizamos el montaje y
+              comprobamos el sistema.
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Mantenimiento</h3>
+              Revisamos las conexiones y el rendimiento para detectar pérdidas
+              de eficiencia.
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="nosotros" class="wrap bloque doble">
+        <img
+          src="recursos/parque.webp"
+          loading="lazy"
+          alt="Paneles solares en un campo"
+        />
+        <div>
+          <div class="etiqueta">Nosotros</div>
+          <h2>Somos SolarStef</h2>
+          <p>
+            Desde La Calera, Córdoba, acercamos la tecnología solar a familias y
+            comercios. En SolarStef.com seleccionamos productos de calidad para
+            generar electricidad, calentar agua y regar con energía renovable.
+          </p>
+          <p>
+            Te acompañamos desde la primera consulta para que puedas elegir una
+            solución sustentable según tu espacio y presupuesto.
+          </p>
+        </div>
+      </section>
+      <section id="beneficios" class="bloque">
+        <div class="wrap">
+          <div class="etiqueta">Beneficios</div>
+          <h2>¿Por qué elegir energía solar?</h2>
+          <ul>
+            <li>
+              <strong>Ahorro</strong> Al producir electricidad en casa, comprás
+              menos energía de la red.
+            </li>
+            <li>
+              <strong>Energía renovable</strong> La luz solar se renueva cada
+              día y su uso no agota reservas de combustible.
+            </li>
+            <li>
+              <strong>Menor impacto ambiental</strong> Los paneles generan
+              electricidad sin quemar combustibles ni emitir humo.
+            </li>
+            <li>
+              <strong>Aprovechamiento del sol</strong> Podés usar la radiación
+              que recibe tu techo para calentar agua.
+            </li>
+            <li>
+              <strong>Independencia energética</strong> Con baterías y un
+              inversor compatible, podés mantener equipos encendidos durante
+              cortes.
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section id="contacto" class="wrap bloque doble">
+        <div>
+          <div class="etiqueta">Contacto</div>
+          <h2>Hablemos de tu proyecto</h2>
+          <p>La Calera, Córdoba · Argentina</p>
+          <p>
+            Simulación escolar. Usá datos ficticios. El formulario no guarda ni
+            envía información.
+          </p>
+          <button class="btn" id="wsp">Simular WhatsApp</button>
+          <p>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+              >Instagram ↗</a
+            >
+            ·
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener"
+              >Facebook ↗</a
+            >
+          </p>
+        </div>
+        <form autocomplete="off">
+          <label
+            >Nombre<input required pattern=".*\S.*" placeholder="Stefy"
+          /></label>
+          <label
+            >Correo electrónico<input
+              required
+              type="email"
+              placeholder="stefy@example.com"
+          /></label>
+          <label
+            >Teléfono<input
+              type="tel"
+              required
+              pattern="[0-9+ ()\-]{7,22}"
+              placeholder="0351 000 0000"
+          /></label>
+          <label
+            >Consulta<textarea
+              required
+              rows="4"
+              placeholder="¿En qué podemos ayudarte?"
+            ></textarea>
+          </label>
+          <button class="btn">Enviar consulta →</button>
+          <p role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="oscuro">
+      <div class="wrap fila">
+        <a class="marca" href="#inicio"
+          ><img src="recursos/sol.svg" alt="" />SolarStef</a
+        >Pro-A La Calera · Diseño de Interfaces · 4.º año
+      </div>
+    </footer>
+    <dialog aria-labelledby="nombre">
+      <button aria-label="Cerrar" id="cerrar">×</button><img alt="" />
+      <h2 id="nombre"></h2>
+      <p></p>
+      <strong></strong
+      ><button class="btn" id="consultar">Consultar producto →</button>
+    </dialog>
+  </body>
+</html>
